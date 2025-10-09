@@ -1,0 +1,25 @@
+# .dockerignore
+
+# This file tells Docker which files and folders to ignore when building the image.
+# This keeps the image small, secure, and prevents build issues.
+
+# Ignore the Python virtual environment
+venv/
+/venv/
+
+# Ignore Python's cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore the local environment file that contains secret keys
+.env
+
+# Ignore Git-related files
+.git
+.gitignore
+
+# Ignore IDE-specific folders
+.vscode/
+.idea/

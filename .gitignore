@@ -1,0 +1,11 @@
+# Python virtual environment
+insightlens/
+__pycache__/
+
+# Environment variables
+.env
+
+# IDE and OS specific files
+.vscode/
+.idea/
+.DS_Store
